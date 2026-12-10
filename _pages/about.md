@@ -27,6 +27,8 @@ His research focuses on explainable artificial intelligence, high-dimensional bi
 
 ## 2026
 
+- **IEEE Transactions on Cybernetics:** Our paper “Spectral-Guided Fuzzy Clustering Neural Network: Scalable and Interpretable Regression in High Dimensions” has been accepted for publication.
+
 - **IEEE Transactions on Knowledge and Data Engineering:** Our paper “FROST: Fuzzy Rule Optimization and Semantic Transfer for Robust Knowledge-Driven Neural Modeling” has been accepted for publication.
 
 - **NeurIPS 2026 :** Our paper “MANGO: Multi-Angle Neural Gated Operators for Chirp-Perturbed PDEs” has been accepted.
@@ -119,6 +121,7 @@ His research focuses on explainable artificial intelligence, high-dimensional bi
   - Yunlong Zhu
     - **Y. Zhu**, Z. Fu, Z. Wang and E.-H. Kim, “MANGO: Multi-Angle Neural Gated Operators for Chirp-Perturbed PDEs,” *Advances in Neural Information Processing Systems* (NeurIPS), 2026
   - Yizhen Wang
+    - **Y. Wang**, H. Duan, Z. Wang\*, Z. Fu, Q. Wu, W. Pedrycz and J. H. Yoon, “Spectral-Guided Fuzzy Clustering Neural Network: Scalable and Interpretable Regression in High Dimensions,” *IEEE Transactions on Cybernetics*, accepted, 2026.
 - **2024 intake**
   - Da Yuan
     - **D. Yuan**, Z. Wang\*, H. Huang, Z. Fu, Q. Wu, S. Zhang and W. Pedrycz, "Spatially Directional Dual-Attention Graph Networks for Fine-Grained PM2.5 Mapping," *Applied Soft Computing*, 2026.
